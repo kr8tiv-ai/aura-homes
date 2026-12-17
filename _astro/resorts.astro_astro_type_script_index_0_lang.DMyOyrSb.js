@@ -1,0 +1,1 @@
+import{a as e}from"./motion.BUeM8ECy.js";import{t}from"./journey.CFJhNDa7.js";e(()=>t());
